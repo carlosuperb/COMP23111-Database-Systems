@@ -1,8 +1,11 @@
 # COMP23111 – Milestone 2: Database Implementation
 
 ## Overview
-Milestone 2 implements the Kilburnazon employee management system, extending the database design from Milestone 1 into a working **PHP/MySQL web application**.
-The system supports both employee and executive roles, enabling searching, filtering, leave management, payroll, promotions, and reporting.
+Milestone 2 implements the **Kilburnazon Employee Management System**, extending the database design from Milestone 1 into a fully functional **PHP/MySQL web application**. 
+The system supports both **employee** and **executive** roles, enabling searching, filtering, leave management, payroll, promotions, and reporting.
+
+For database design materials (ERD, 3NF relations, and Physical Data Model), please see the
+[`milestone1-database-design` branch](https://github.com/carlosuperb/COMP23111-Database-Systems/tree/milestone1-database-design).
 
 ---
 
